@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software and the original data sources."
+type: software
+title: "Gated-ssGBLUP for selection in forest trees"
+version: "1.0.0"
+repository-code: "https://github.com/shenxuyang58/Gated-ssGBLUP"
+authors:
+  - family-names: Zhang
+    given-names: Jinxiong
+    orcid: "https://orcid.org/0000-0002-8733-4622"
+  - family-names: Shen
+    given-names: Xuyang
+  - family-names: Xu
+    given-names: Hedong
+    orcid: "https://orcid.org/0009-0007-3843-9149"
+  - family-names: Ni
+    given-names: Dandan
